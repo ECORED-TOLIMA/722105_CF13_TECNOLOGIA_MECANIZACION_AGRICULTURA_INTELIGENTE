@@ -1,1 +1,2 @@
-module.exports = 'Ecored Base PKG'
+module.exports =
+  'Ejecución, evaluación y mejora de las labores de preparación de suelos agrícolas'

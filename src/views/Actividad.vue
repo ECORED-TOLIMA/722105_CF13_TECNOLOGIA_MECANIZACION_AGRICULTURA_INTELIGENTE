@@ -6,12 +6,9 @@
       // Para parrafo usar: <ActividadController :parrafo="parrafo"/>
       #Actividad                
       <ActividadController :cuestionario="cuestionario"/>
-  
   </template>
-
 <script>
 import ActividadController from '@ecored-sena/boulder-kit/plugin/components/actividad/ActividadController.vue'
-
 export default {
   name: 'ActividadDidactica',
   components: {
@@ -22,7 +19,7 @@ export default {
       tema: 'Microcontroladores y sensores',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> evaluar los conocimientos sobre la ejecución, evaluación y mejora de las labores de preparación de suelos agrícolas, teniendo en cuenta las condiciones del terreno, el manejo de maquinaria e implementos, la seguridad en las operaciones y la optimización de los recursos.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO.',
@@ -30,405 +27,692 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuál es el propósito principal de las labores de prelabranza?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Realizar la cosecha de los productos agrícolas.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
-              esCorrecta: true,
+              texto: 'Aplicar fertilizantes durante el desarrollo del cultivo.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
+              texto:
+                'Preparar las condiciones del terreno antes de las labores principales de labranza.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Controlar exclusivamente las plagas del cultivo.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué se busca con el manejo adecuado de los residuos vegetales?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
+              texto:
+                'Aprovecharlos, incorporarlos o disponerlos adecuadamente según las condiciones del terreno.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Retirarlos siempre mediante quema.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Acumularlos en los canales de drenaje.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'Evitar cualquier tipo de aprovechamiento.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto: '¿Qué representa la capacidad de campo del suelo?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto:
+                'La cantidad máxima de agua que puede recibir un suelo antes de inundarse.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
+                'El contenido de agua que permanece en el suelo después de que el exceso de agua gravitacional ha drenado.',
+              esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto:
+                'El nivel de humedad en el que las plantas ya no pueden recuperarse.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto:
+                'La condición en la que el suelo pierde completamente su humedad.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Cuál es una consecuencia de realizar labores de labranza cuando el suelo presenta exceso de humedad?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Mayor facilidad para la aireación del suelo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Disminución automática del consumo de combustible.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Mejor distribución de los residuos vegetales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Compactación y deterioro de la estructura del suelo.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 5,
+          texto:
+            '¿Cuál es la principal función de la nivelación de terrenos agrícolas?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Adecuar la superficie del terreno para favorecer la distribución del agua y las labores agrícolas.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Incrementar la cantidad de residuos vegetales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Sustituir todas las labores de preparación del suelo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Aumentar la pendiente del terreno sin criterios técnicos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 6,
+          texto: '¿Qué permite determinar un aforo en un canal de agua?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La profundidad de trabajo de un implemento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La cantidad de combustible consumido por un tractor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'El caudal o volumen de agua que circula por una sección durante un tiempo determinado.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'La capacidad de carga de una máquina agrícola.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 7,
+          texto: '¿Cuál es la principal función de una traílla agrícola?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Aplicar fertilizantes de manera localizada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Cortar, recoger, transportar y distribuir suelo durante la adecuación del terreno.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Medir la humedad del suelo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Controlar automáticamente la dirección del tractor.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 8,
+          texto:
+            '¿Qué debe comprobarse antes de acoplar un implemento a un tractor?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Únicamente el color del implemento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La cantidad de residuos vegetales del lote.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'El número de trabajadores disponibles.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'La compatibilidad de potencia, enganche y conexiones entre el tractor y el implemento.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 9,
+          texto:
+            '¿Cuál es la finalidad del sistema ISOBUS en la maquinaria agrícola?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Facilitar la comunicación y el intercambio de información entre tractores, implementos y dispositivos compatibles.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Aumentar la capacidad del tanque de combustible.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Reemplazar los sistemas hidráulicos de los implementos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Medir exclusivamente la profundidad del suelo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 10,
+          texto: '¿Qué caracteriza al sistema de guiado automático?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'El operador conduce utilizando únicamente referencias visuales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'El tractor se desplaza sin ningún tipo de supervisión.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'El sistema electrónico controla la dirección de la maquinaria para seguir trayectorias establecidas.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'El implemento determina por sí solo la velocidad del tractor.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 11,
+          texto:
+            '¿Cuál es el propósito de calibrar los equipos e implementos agrícolas?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto: 'Incrementar el peso de la maquinaria.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
               texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+                'Comprobar y ajustar los sistemas y parámetros para garantizar la precisión de su funcionamiento.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'Cambiar el tipo de combustible utilizado.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'Reducir el ancho de trabajo de todos los implementos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué acción corresponde a una medida de seguridad antes de intervenir un implemento acoplado al tractor?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Mantener el motor encendido para facilitar el movimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Ubicarse entre el tractor y el implemento mientras se realizan maniobras.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Retirar los elementos de protección de la toma de fuerza.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Apagar el motor, retirar la llave y asegurar la maquinaria antes de realizar la intervención.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 13,
+          texto:
+            '¿Cuál es la finalidad de utilizar elementos de protección personal durante las labores mecanizadas?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Reducir la exposición a peligros y proteger la integridad de los trabajadores.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Incrementar la velocidad de operación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Evitar el mantenimiento de los equipos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Reemplazar los protocolos de seguridad.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Un tractor trabaja con un implemento de 2,5 metros de ancho a una velocidad de 6 km/h. ¿Cuál es su rendimiento teórico?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: '10 ha/h',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: '2,5 ha/h',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '1,5 ha/h',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto: '15 ha/h',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            'Un lote tiene 120 metros de largo y 100 metros de ancho. ¿Cuál es su superficie en hectáreas?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: '12 ha',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '1,2 ha',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: '120 ha',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '0,12 ha',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué indicador permite establecer la cantidad de combustible utilizada por hectárea trabajada?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Rendimiento teórico.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Tiempo de mantenimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Velocidad de desplazamiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Consumo de combustible por hectárea.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Cuál de las siguientes situaciones puede ocasionar una profundidad de trabajo irregular?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Una calibración inadecuada del implemento o el desgaste de sus elementos de penetración.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'La organización de los registros de operación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La utilización de elementos de protección personal.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La conservación de los manuales técnicos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 18,
+          texto:
+            'Durante la preparación del suelo se identifica una profundidad de trabajo irregular. ¿Qué acción correctiva resulta pertinente?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Aumentar el consumo de combustible sin revisar el equipo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Continuar la labor sin realizar modificaciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Revisar y calibrar la profundidad del implemento y comprobar sus elementos de penetración.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Eliminar los registros de operación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Cuál es la finalidad de los informes de ejecución y evaluación de las labores?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Reemplazar los manuales de operación de la maquinaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Documentar las actividades, analizar los resultados e identificar oportunidades de mejora.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Registrar únicamente el nombre del operador que está realizando la labor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Evitar la revisión del rendimiento de los equipos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 20,
+          texto: '¿Qué representa la etapa de verificar dentro del ciclo PHVA?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Definir los recursos antes de iniciar una actividad agrícola.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Ejecutar las labores sin realizar seguimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Establecer nuevos procedimientos sin analizar resultados de la actividad agrícola.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Evaluar los resultados obtenidos y comprobar la efectividad de las acciones implementadas.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            '¡Excelente trabajo! Se evidencia la apropiación de los conocimientos relacionados con la preparación de suelos agrícolas, la operación segura de maquinaria y equipos, la evaluación de las labores mecanizadas y la implementación de acciones de mejora.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha superado la actividad y demuestra sólidos conocimientos sobre el componente formativo.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'No ha superado la actividad. Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
     },
     parrafo: {
       tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
