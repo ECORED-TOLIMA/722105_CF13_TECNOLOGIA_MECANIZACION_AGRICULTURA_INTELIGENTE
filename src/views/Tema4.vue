@@ -153,14 +153,14 @@
     separador
     #t_4_3.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 4.3 Acople de equipos e implementos a la maquinaria agrícola
-    .row.justify-content-center.align-items-center.mb-0
+    .row.justify-content-center.align-items-center.mb-4
       .col.col-lg-4.col-8.col-md-6.order-lg-1.order-1.mb-lg-0.mb-3
         figure
           img(src='@/assets/curso/temas/t4/img06.jpg', alt='')
       .col.col-lg-8.col-12.order-lg-2.order-2
         .cajon.c05.p-4.mb-0
           p El acople de equipos e implementos a la maquinaria agrícola es el procedimiento mediante el cual se conectan los implementos al tractor u otra máquina de trabajo, con el propósito de transmitir fuerza, movimiento y potencia para ejecutar las labores de preparación del suelo. Este proceso requiere identificar los sistemas de conexión, comprobar la compatibilidad entre los equipos y realizar los ajustes necesarios para garantizar una operación segura y eficiente.
-    p.mb-0 Los principales sistemas utilizados para conectar implementos a la maquinaria agrícola son:
+    p.mb-4 Los principales sistemas utilizados para conectar implementos a la maquinaria agrícola son:
     .row.justify-content-center.mb-4(data-aos="flip-up")
       .col.col-12.col-lg-10
         .titulo-sexto.color-acento-contenido
@@ -287,31 +287,31 @@
         SlyderA(tipo="b")
           .row.justify-content-center.my-lg-4
             .col-lg-6.mb-4.mb-md-0.order-lg-1.order-2
-              p Terminal universal (UT): pantalla instalada en la cabina del tractor que permite al operador interactuar con los implementos compatibles y controlar sus funciones.
+              p <b>Terminal universal (UT)</b>: pantalla instalada en la cabina del tractor que permite al operador interactuar con los implementos compatibles y controlar sus funciones.
             .col-lg-6.order-lg-2.order-1
               figure
                 img(src='@/assets/curso/temas/t4/img17.jpg', alt='')
           .row.justify-content-center.my-lg-4
             .col-lg-6.mb-4.mb-md-0.order-lg-1.order-2
-              p Unidad electrónica de control (ECU): dispositivo encargado de gestionar las funciones electrónicas del tractor o del implemento, procesar información y ejecutar órdenes.
+              p <b>Unidad electrónica de control (ECU)</b>: dispositivo encargado de gestionar las funciones electrónicas del tractor o del implemento, procesar información y ejecutar órdenes.
             .col-lg-6.order-lg-2.order-1
               figure
                 img(src='@/assets/curso/temas/t4/img18.jpg', alt='')
           .row.justify-content-center.my-lg-4
             .col-lg-6.mb-4.mb-md-0.order-lg-1.order-2
-              p Conectores y cableado ISOBUS: permiten establecer la conexión física y la comunicación de datos entre el tractor y el implemento.
+              p <b>Conectores y cableado ISOBUS</b>: permiten establecer la conexión física y la comunicación de datos entre el tractor y el implemento.
             .col-lg-6.order-lg-2.order-1
               figure
                 img(src='@/assets/curso/temas/t4/img19.jpg', alt='')
           .row.justify-content-center.my-lg-4
             .col-lg-6.mb-4.mb-md-0.order-lg-1.order-2
-              p Controlador de tareas (Task Controller): permite gestionar determinadas operaciones agrícolas, registrar información y controlar aplicaciones de insumos de acuerdo con mapas o instrucciones, según las funciones disponibles.
+              p <b>Controlador de tareas (Task Controller)</b>: permite gestionar determinadas operaciones agrícolas, registrar información y controlar aplicaciones de insumos de acuerdo con mapas o instrucciones, según las funciones disponibles.
             .col-lg-6.order-lg-2.order-1
               figure
                 img(src='@/assets/curso/temas/t4/img20.jpg', alt='')
           .row.justify-content-center.my-lg-4
             .col-lg-6.mb-4.mb-md-0.order-lg-1.order-2
-              p Controles auxiliares (AUX-N): permiten manejar funciones específicas del implemento mediante dispositivos de control adicionales, cuando existe compatibilidad.
+              p <b>Controles auxiliares (AUX-N)</b>: permiten manejar funciones específicas del implemento mediante dispositivos de control adicionales, cuando existe compatibilidad.
             .col-lg-6.order-lg-2.order-1
               figure
                 img(src='@/assets/curso/temas/t4/img21.jpg', alt='')
@@ -326,23 +326,23 @@
           li.mb-2 
             .lista-ol--cuadro__vineta.v--green
               span A
-            p.mb-0 Conexión física: se conecta el implemento al tractor mediante el conector ISOBUS correspondiente.
+            p.mb-0 <b>Conexión física</b>: se conecta el implemento al tractor mediante el conector ISOBUS correspondiente.
           li.mb-2 
             .lista-ol--cuadro__vineta.v--green
               span B
-            p.mb-0 Reconocimiento del implemento: el sistema identifica los dispositivos conectados y sus funciones disponibles.
+            p.mb-0 <b>Reconocimiento del implemento</b>: el sistema identifica los dispositivos conectados y sus funciones disponibles.
           li.mb-2 
             .lista-ol--cuadro__vineta.v--green
               span C
-            p.mb-0 Comunicación de datos: se intercambia información entre las unidades electrónicas de control y el terminal de la cabina.
+            p.mb-0 <b>Comunicación de datos</b>: se intercambia información entre las unidades electrónicas de control y el terminal de la cabina.
           li.mb-2 
             .lista-ol--cuadro__vineta.v--green
               span D
-            p.mb-0 Interacción del operador: se utilizan los controles disponibles en el terminal para consultar información y gestionar las funciones compatibles.
+            p.mb-0 <b>Interacción del operador</b>: se utilizan los controles disponibles en el terminal para consultar información y gestionar las funciones compatibles.
           li.mb-0
             .lista-ol--cuadro__vineta.v--green
               span E
-            p.mb-0 Ejecución y registro de operaciones: según la configuración, se controlan funciones del implemento y se registran datos relacionados con la labor agrícola.
+            p.mb-0 <b>Ejecución y registro de operaciones</b>: según la configuración, se controlan funciones del implemento y se registran datos relacionados con la labor agrícola.
     p.mb-4 La incorporación de este estándar ofrece ventajas para la operación de maquinaria agrícola, entre ellas:
     .row.justify-content-center.mb-4
       .col-lg-10.col-12
@@ -516,22 +516,22 @@
         .recurso-pasos.w-100.h-100.d-flex.flex-column
           .recurso-pasos__item.recurso-pasos__item--verde.d-flex.align-items-center.p-3.flex-fill
             .recurso-pasos__letra.d-flex.align-items-center.justify-content-center.fw-bold.me-3.flex-shrink-0 A
-            p.mb-0 Profundidad de trabajo: determina la penetración del implemento en el suelo, de acuerdo con el tipo de labor y las condiciones del terreno.
+            p.mb-0 <b>Profundidad de trabajo</b>: determina la penetración del implemento en el suelo, de acuerdo con el tipo de labor y las condiciones del terreno.
           .recurso-pasos__item.recurso-pasos__item--crema.d-flex.align-items-center.p-3.flex-fill
             .recurso-pasos__letra.d-flex.align-items-center.justify-content-center.fw-bold.me-3.flex-shrink-0 B
-            p.mb-0 Altura e inclinación: permiten establecer la posición de los componentes de trabajo, como cuchillas, discos y hojas niveladoras.
+            p.mb-0 <b>Altura e inclinación</b>: permiten establecer la posición de los componentes de trabajo, como cuchillas, discos y hojas niveladoras.
           .recurso-pasos__item.recurso-pasos__item--verde.d-flex.align-items-center.p-3.flex-fill
             .recurso-pasos__letra.d-flex.align-items-center.justify-content-center.fw-bold.me-3.flex-shrink-0 C
-            p.mb-0 Ángulo de operación: define la orientación de los elementos de trabajo para conseguir el efecto requerido sobre el suelo.
+            p.mb-0 <b>Ángulo de operación</b>: define la orientación de los elementos de trabajo para conseguir el efecto requerido sobre el suelo.
           .recurso-pasos__item.recurso-pasos__item--crema.d-flex.align-items-center.p-3.flex-fill
             .recurso-pasos__letra.d-flex.align-items-center.justify-content-center.fw-bold.me-3.flex-shrink-0 D
-            p.mb-0 Velocidad de operación: se selecciona de acuerdo con el implemento, la labor que se ejecutará y las recomendaciones del fabricante.
+            p.mb-0 <b>Velocidad de operación</b>: se selecciona de acuerdo con el implemento, la labor que se ejecutará y las recomendaciones del fabricante.
           .recurso-pasos__item.recurso-pasos__item--verde.d-flex.align-items-center.p-3.flex-fill
             .recurso-pasos__letra.d-flex.align-items-center.justify-content-center.fw-bold.me-3.flex-shrink-0 E
-            p.mb-0 Parámetros hidráulicos: comprenden las condiciones de funcionamiento de los cilindros, conexiones y sistemas de control hidráulico.
+            p.mb-0 <b>Parámetros hidráulicos</b>: comprenden las condiciones de funcionamiento de los cilindros, conexiones y sistemas de control hidráulico.
           .recurso-pasos__item.recurso-pasos__item--crema.d-flex.align-items-center.p-3.flex-fill
             .recurso-pasos__letra.d-flex.align-items-center.justify-content-center.fw-bold.me-3.flex-shrink-0 F
-            p.mb-0 Parámetros electrónicos: incluyen la programación de monitores, sensores, receptores GNSS y dispositivos de control, cuando el equipo dispone de estas tecnologías.
+            p.mb-0 <b>Parámetros electrónicos</b>: incluyen la programación de monitores, sensores, receptores GNSS y dispositivos de control, cuando el equipo dispone de estas tecnologías.
       .col-lg-4.col-12.d-flex.order-lg-1.order-1
         figure.w-100.h-100.mb-0
           img.w-100.h-100.recurso-pasos__img(src='@/assets/curso/temas/t4/img34.jpg', alt='')
@@ -574,22 +574,22 @@
         figure.mb-0
           img(src='@/assets/curso/temas/t4/img41.jpg', alt='') 
         .cajon.c01.p-4.mb-4
-          p.mb-0 Piedras u otros obstáculos que interfieran con la operación.
+          p.mb-0 Corrección de la profundidad de trabajo.
       .col-lg-4.col-12
         figure.mb-0
           img(src='@/assets/curso/temas/t4/img42.jpg', alt='') 
         .cajon.c01.p-4.mb-4
-          p.mb-0 Restos de materiales ajenos al sistema productivo.
+          p.mb-0 Modificación de la inclinación o posición de los implementos.
       .col-lg-4.col-12
         figure.mb-0
           img(src='@/assets/curso/temas/t4/img43.jpg', alt='') 
         .cajon.c01.p-4.mb-4
-          p.mb-0 Vegetación que dificulte el trabajo de los equipos
+          p.mb-0 Ajuste de los elementos de corte y penetración.
       .col-lg-4.col-12
         figure.mb-0
           img(src='@/assets/curso/temas/t4/img44.jpg', alt='') 
         .cajon.c01.p-4.mb-4
-          p.mb-0 Residuos de actividades agrícolas anteriores.
+          p.mb-0 Regulación de los sistemas hidráulicos.
           br
       .col-lg-4.col-12
         figure.mb-0
@@ -702,49 +702,49 @@
                   figure
                     img(src="@/assets/curso/temas/t4/img50.svg", alt="alt").img100
                 .col
-                  p.mb-0 Velocidad de desplazamiento: mantener una velocidad adecuada según el tipo de implemento, las características del suelo y la labor realizada.
+                  p.mb-0 <b>Velocidad de desplazamiento</b>: mantener una velocidad adecuada según el tipo de implemento, las características del suelo y la labor realizada.
             .crd.crd--avatarHorizontal.py-4.mb-0
               .row.align-items-center
                 .col-1
                   figure
                     img(src="@/assets/curso/temas/t4/img51.svg", alt="alt").img100
                 .col
-                  p.mb-0 Profundidad de trabajo: controlar la penetración del implemento para alcanzar las condiciones requeridas sin generar esfuerzos innecesarios.
+                  p.mb-0 <b>Profundidad de trabajo</b>: controlar la penetración del implemento para alcanzar las condiciones requeridas sin generar esfuerzos innecesarios.
             .crd.crd--avatarHorizontal.py-4.mb-0
               .row.align-items-center
                 .col-1
                   figure
                     img(src="@/assets/curso/temas/t4/img52.svg", alt="alt").img100
                 .col
-                  p.mb-0 Uniformidad de la labor: comprobar que el trabajo realizado mantenga condiciones similares en toda el área intervenida.
+                  p.mb-0 <b>Uniformidad de la labor</b>: comprobar que el trabajo realizado mantenga condiciones similares en toda el área intervenida.
             .crd.crd--avatarHorizontal.py-4.mb-0
               .row.align-items-center
                 .col-1
                   figure
                     img(src="@/assets/curso/temas/t4/img53.svg", alt="alt").img100
                 .col
-                  p.mb-0 Funcionamiento de los implementos: verificar el comportamiento de los elementos de corte, discos, cuchillas y demás componentes.
+                  p.mb-0 <b>Funcionamiento de los implementos</b>: verificar el comportamiento de los elementos de corte, discos, cuchillas y demás componentes.
             .crd.crd--avatarHorizontal.crd--last.py-4.mb-0
               .row.align-items-center
                 .col-1
                   figure
                     img(src="@/assets/curso/temas/t4/img54.svg", alt="alt").img100
                 .col
-                  p.mb-0 Consumo de combustible: controlar el aprovechamiento de la energía y evitar operaciones que generen consumos innecesarios.
+                  p.mb-0 <b>Consumo de combustible</b>: controlar el aprovechamiento de la energía y evitar operaciones que generen consumos innecesarios.
             .crd.crd--avatarHorizontal.py-4.mb-0
               .row.align-items-center
                 .col-1
                   figure
                     img(src="@/assets/curso/temas/t4/img55.svg", alt="alt").img100
                 .col
-                  p.mb-0 Sistemas tecnológicos: supervisar la información proporcionada por monitores, sensores y dispositivos de agricultura de precisión, cuando estén disponibles.
+                  p.mb-0 <b>Sistemas tecnológicos</b>: supervisar la información proporcionada por monitores, sensores y dispositivos de agricultura de precisión, cuando estén disponibles.
             .crd.crd--avatarHorizontal.crd--last.py-4.mb-0
               .row.align-items-center
                 .col-1
                   figure
                     img(src="@/assets/curso/temas/t4/img56.svg", alt="alt").img100
                 .col
-                  p.mb-0 Condiciones de seguridad: mantener una conducción responsable, respetar las recomendaciones del fabricante y detener la operación cuando se identifiquen condiciones que puedan comprometer la seguridad.
+                  p.mb-0 <b>Condiciones de seguridad</b>: mantener una conducción responsable, respetar las recomendaciones del fabricante y detener la operación cuando se identifiquen condiciones que puedan comprometer la seguridad.
     p.mb-4 Al finalizar las labores, se deben realizar actividades que permitan conservar los equipos en condiciones adecuadas y disponer de información sobre el trabajo ejecutado:
     .row.justify-content-center.mb-4
       .col-12

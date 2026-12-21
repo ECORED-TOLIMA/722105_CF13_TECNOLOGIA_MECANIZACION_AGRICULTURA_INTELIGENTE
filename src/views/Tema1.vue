@@ -73,7 +73,7 @@
         figure.mb-0
           img(src='@/assets/curso/temas/t1/img06.png', alt='') 
         .cajon.c01.p-4.mb-4
-          p.mb-0 Vegetación que dificulte el trabajo de los equipos
+          p.mb-0 Vegetación que dificulte el trabajo de los equipos.
       .col-lg-4.col-12
         figure.mb-0
           img(src='@/assets/curso/temas/t1/img07.png', alt='') 
@@ -209,7 +209,7 @@
               tr
                 td.td-c01(data-aos="fade-down") Elaboración de <em>compost</em>
                 td.td-c01(data-aos="fade-down") Consiste en transformar residuos orgánicos mediante un proceso controlado de descomposición para obtener <em>compost</em>.
-                td.td-c01(data-aos="fRequiere condiciones apropiadas de humedad, aireación, temperatura y manejo del material.ade-down") 
+                td.td-c01(data-aos="fade-down") Requiere condiciones apropiadas de humedad, aireación, temperatura y manejo del material.
               tr
                 td(data-aos="fade-down") Aprovechamiento como alimento animal
                 td(data-aos="fade-down") Algunos residuos vegetales pueden utilizarse como alimento o complemento alimenticio para animales.

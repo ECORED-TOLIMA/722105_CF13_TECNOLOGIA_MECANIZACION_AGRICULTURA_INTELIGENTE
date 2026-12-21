@@ -18,6 +18,15 @@
     separador
     #t_2_1.titulo-segundo.color-acento-contenido(data-aos="flip-up")
       h2 2.1 Índices de humedad del suelo
+    .row.justify-content-center.align-items-center.mb-4
+      .col.col-lg-4.col-8.col-md-6.order-lg-2.order-1.mb-lg-0.mb-3
+        figure
+          img(src='@/assets/curso/temas/t2/img42.jpg', alt='')
+      .col.col-lg-8.col-12.order-lg-1.order-2
+        p.mb-4 La humedad del suelo corresponde a la cantidad de agua que se encuentra almacenada en sus poros. Su contenido varía de acuerdo con las características del suelo, la textura, la estructura, la profundidad, las condiciones climáticas y el aporte de agua proveniente de la lluvia o el riego.
+        .cajon.c01.p-4.mb-4
+          p.mb-0 La determinación de la humedad permite conocer la cantidad de agua presente en el suelo y reconocer sus condiciones antes de realizar las labores agrícolas. Para ello, se utilizan diferentes índices que expresan el contenido de agua en relación con la masa o el volumen de suelo.
+        p.mb-0 El contenido de humedad puede expresarse principalmente de dos maneras:
     .row.justify-content-center.mb-4
       .col.col-12
         .cajon.cajon.c02.p-4.mb-0
@@ -558,7 +567,7 @@
                   p.mb-0 Cuando está demasiado seco, puede ofrecer mayor resistencia a la penetración de los implementos y favorecer la formación de terrones.
           .row(numero="2" titulo="Textura del suelo")
             .col-12.mb-4.mb-md-0
-              p Textura del suelo: la proporción de arena, limo y arcilla influye en la retención de agua, la consistencia y la facilidad para realizar las labores agrícolas. Se presenta en:
+              p La proporción de arena, limo y arcilla influye en la retención de agua, la consistencia y la facilidad para realizar las labores agrícolas. Se presenta en:
               ul.lista-ul.mb-4
                 li
                   i.lista-ul__vineta
@@ -571,16 +580,16 @@
                   p.mb-0 Suelos arcillosos: retienen mayor cantidad de agua y pueden presentar alta adherencia cuando están húmedos y mayor dureza cuando están secos.
           .row(numero="3" titulo="Consistencia y estructura del suelo")
             .col-12.mb-4.mb-md-0
-              p.mb-0 Consistencia y estructura del suelo: se debe evaluar la facilidad con la que el suelo puede desintegrarse y conservar una estructura adecuada durante las operaciones. Un suelo con condiciones favorables para la labranza tiende a desmenuzarse sin formar bloques excesivamente grandes ni convertirse en una masa pegajosa. También es importante identificar zonas compactadas que puedan dificultar la penetración de los implementos.
+              p.mb-0 Se debe evaluar la facilidad con la que el suelo puede desintegrarse y conservar una estructura adecuada durante las operaciones. Un suelo con condiciones favorables para la labranza tiende a desmenuzarse sin formar bloques excesivamente grandes ni convertirse en una masa pegajosa. También es importante identificar zonas compactadas que puedan dificultar la penetración de los implementos.
           .row(numero="4" titulo="Condiciones de transitabilidad del terreno")
             .col-12.mb-4.mb-md-0
-              p.mb-0 Condiciones de transitabilidad del terreno: antes de ingresar con maquinaria agrícola, es necesario evaluar la capacidad del terreno para soportar el tránsito de los equipos sin generar hundimientos, huellas profundas o compactación. Se deben considerar la humedad, la pendiente, las características de la superficie y el peso de la maquinaria que se utilizará.
+              p.mb-0 Antes de ingresar con maquinaria agrícola, es necesario evaluar la capacidad del terreno para soportar el tránsito de los equipos sin generar hundimientos, huellas profundas o compactación. Se deben considerar la humedad, la pendiente, las características de la superficie y el peso de la maquinaria que se utilizará.
           .row(numero="5" titulo="Tipo de labor e implementos agrícolas")
             .col-12.mb-4.mb-md-0
-              p.mb-0 Tipo de labor e implementos agrícolas: la selección del momento adecuado también depende de la operación que se va a realizar y de las características de los equipos. Por ejemplo, las labores de arado, rastrillado, cincelado y nivelación requieren condiciones específicas de humedad y consistencia. Por esta razón, se deben considerar la profundidad de trabajo, el tipo de implemento, la potencia del tractor y las condiciones del terreno.
+              p.mb-0 La selección del momento adecuado también depende de la operación que se va a realizar y de las características de los equipos. Por ejemplo, las labores de arado, rastrillado, cincelado y nivelación requieren condiciones específicas de humedad y consistencia. Por esta razón, se deben considerar la profundidad de trabajo, el tipo de implemento, la potencia del tractor y las condiciones del terreno.
           .row(numero="6" titulo="Condiciones climáticas")
             .col-12.mb-4.mb-md-0
-              p.mb-0 Condiciones climáticas: las lluvias, la temperatura, la radiación solar y la evaporación influyen en los cambios de humedad del suelo. Por ello, es importante considerar el comportamiento del clima antes de programar las labores mecanizadas.
+              p.mb-0 Las lluvias, la temperatura, la radiación solar y la evaporación influyen en los cambios de humedad del suelo. Por ello, es importante considerar el comportamiento del clima antes de programar las labores mecanizadas.
     p.mb-4 La evaluación puede realizarse mediante observación directa, pruebas manuales y herramientas de medición. Estos métodos permiten reconocer las condiciones del terreno y apoyar la toma de decisiones antes de iniciar la labranza.
     .row.justify-content-center.mb-4(data-aos="flip-up")
       .col.col-12.col-lg-10
