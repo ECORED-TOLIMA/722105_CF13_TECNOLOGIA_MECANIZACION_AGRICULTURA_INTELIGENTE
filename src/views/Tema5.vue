@@ -286,7 +286,7 @@
       .col.col-12.col-lg-10
         .titulo-sexto.color-acento-contenido
           h5 Tabla 12.
-          span Matriz de competibilidad
+          span Matriz de compatibilidad
         .tabla-a.color-acento-contenido
           table
             thead

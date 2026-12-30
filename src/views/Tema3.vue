@@ -244,7 +244,7 @@
                       .formula-box.d-flex.align-items-center.flex-wrap.justify-content-center.p-2
                         span.fw-bold.me-2.text-dark Q =
                         .fraccion.text-center
-                          span.fw-bold.text-dark A x v
+                          span.fw-bold.text-dark A × v
           p Donde:
           ul.lista-ul.mb-4
             li
@@ -351,7 +351,7 @@
                 .col-lg-6.col-12.order-lg-2.order-1
                   figure
                     img(src='@/assets/curso/temas/t3/img22.jpg', alt='')
-              .row(titulo="Topadora o bulldozer")
+              .row(titulo="Topadora o <em>bulldozer</em>")
                 .col-lg-6.col-12.mb-0.mb-md-0
                   p.mb-0 Máquina de orugas equipada con una hoja frontal que permite realizar movimientos de tierra, retirar material, rellenar depresiones y efectuar nivelaciones iniciales.
                 .col-lg-6.col-12.order-lg-2.order-1
@@ -369,7 +369,7 @@
                 .col-lg-6.col-12.order-lg-2.order-1
                   figure
                     img(src='@/assets/curso/temas/t3/img25.jpg', alt='')
-              .row(titulo="Niveladora láser")
+              .row(titulo="Niveladora con sistema GPS o GNSS")
                 .col-lg-6.col-12.mb-0.mb-md-0
                   p.mb-0 Sistema de nivelación que utiliza un emisor láser, un receptor y un mecanismo de control para orientar la posición de la hoja niveladora y obtener una superficie con pendientes.
                 .col-lg-6.col-12.order-lg-2.order-1
@@ -409,7 +409,7 @@
               p.mb-0 Se realiza la inspección del equipo, el acople a la máquina y los ajustes de altura, inclinación y profundidad de trabajo.
           .row(numero="2" titulo="Corte del suelo")
             .col-12.mb-4.mb-md-0
-              p.mb-0 La cuchilla o elemento de trabajo penetra en la superficie y retira el material necesario para corregir las irregularidades
+              p.mb-0 La cuchilla o elemento de trabajo penetra en la superficie y retira el material necesario para corregir las irregularidades.
           .row(numero="3" titulo="Desplazamiento del material")
             .col-12.mb-4.mb-md-0
               p.mb-0 El suelo removido se transporta o desplaza hacia las zonas que requieren relleno.

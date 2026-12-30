@@ -283,7 +283,7 @@
           .crd_hover_txt--body
             h5.t1.mb-3 Resistencia al paso de los implementos
             h5.t2.mb-2 Resistencia al paso de los implementos
-            p.mb-0 Influye en la fuerza de tracción que requiere la maquinaria durante la operación
+            p.mb-0 Influye en la fuerza de tracción que requiere la maquinaria durante la operación.
       .col-xl-4.col-lg-4.col-md-10.col-12.mb-xl-0
         .crd_hover_txt.mb-4(data-aos="flip-left")(@mouseover="mostrarIndicador = true")
           .indicador--hover(v-if="mostrarIndicador")

@@ -66,7 +66,7 @@
                     li
                       i.lista-ul__vineta
                       p.mb-0 <b>Rodillo agrícola</b>: equipo utilizado para presionar y emparejar la superficie del terreno, reducir irregularidades y mejorar las condiciones del suelo según los requerimientos del cultivo.
-              .row(titulo="C) Equipos para la adecuación y conformación del terreno:")
+              .row(titulo="C) Equipos para la adecuación y conformación del terreno")
                 .col-12.mb-0.mb-md-0
                   ul.lista-ul.mb-4
                     li
@@ -111,7 +111,7 @@
                   p.mb-0 Potencia y capacidad de la maquinaria disponible.
                 li 
                   i.fas.fa-seedling
-                  p.mb-0 Consumo de combustible, rendimiento y eficiencia de la operación
+                  p.mb-0 Consumo de combustible, rendimiento y eficiencia de la operación.
     p.mb-0 La utilización adecuada de los implementos permite realizar las labores de preparación del suelo de acuerdo con las necesidades del sistema productivo. Es importante evitar operaciones innecesarias o excesivas, debido a que pueden ocasionar degradación de la estructura, compactación y pérdida de suelo.
     separador
     #t_4_2.titulo-segundo.color-acento-contenido(data-aos="flip-up")
