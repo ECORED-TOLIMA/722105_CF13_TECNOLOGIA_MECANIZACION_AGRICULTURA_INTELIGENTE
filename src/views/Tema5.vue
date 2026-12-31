@@ -95,18 +95,25 @@
             figure
               img(src='@/assets/curso/temas/t5/img05.svg', alt='')
           .tarjeta.color-secundario.p-3(x="19.9%" y="12%" numero="+")
+            h5 Casco de seguridad
             p Protege la cabeza frente a golpes y caída de objetos.
           .tarjeta.color-secundario.p-3(x="79.5%" y="19%" numero="+")
+            h5 Gafas de seguridad
             p Protegen los ojos contra polvo, partículas y residuos proyectados.
           .tarjeta.color-secundario.p-3(x="84.2%" y="37.5%" numero="+")
+            h5 Protección respiratoria
             p Reduce la inhalación de polvo y otras partículas, según el riesgo identificado.
           .tarjeta.color-secundario.p-3(x="16.5%" y="31.5%" numero="+")
+            h5 Protección auditiva
             p Reduce la exposición al ruido generado por la maquinaria.
           .tarjeta.color-secundario.p-3(x="21.5%" y="53.2%" numero="+")
+            h5 Ropa de trabajo
             p Protege el cuerpo frente a suciedad, rozaduras y condiciones propias de la actividad.
           .tarjeta.color-secundario.p-3(x="84.2%" y="59%" numero="+")
+            h5 Guantes de protección
             p Protegen las manos durante actividades de inspección, manipulación y mantenimiento.
           .tarjeta.color-secundario.p-3(x="78.8%" y="81.5%" numero="+")
+            h5 Botas de seguridad
             p Protegen los pies frente a golpes, aplastamientos y condiciones del terreno.
     .row.justify-content-center.col-12.mb-lg-4.mb-0
       figure.movil
